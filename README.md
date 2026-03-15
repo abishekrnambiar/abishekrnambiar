@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_My_Work-ffffff?style=for-the-badge&labelColor=0a0a0a)](https://abishekrnambiar.github.io/portfolio-template)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_My_Work-ffffff?style=for-the-badge&labelColor=0a0a0a)](https://abishekrnambiar.github.io)
 
 </div>
 
@@ -38,7 +38,6 @@
 
 | | Project | Stack |
 |---|---|---|
-| 🗳️ | [Secure Digital Election System](#) | FastAPI · PostgreSQL · JWT |
 | 📊 | [Precision Trade Ledger](https://github.com/abishekrnambiar/precision-trade-ledger) | Python · JS · CSV |
 | 📡 | [Automated News & Alert Router](https://github.com/abishekrnambiar/Automated-News-Alert-Router) | Python · Telethon · AsyncIO |
 | 🎓 | [Smart School Gradebook](https://github.com/abishekrnambiar/Smart_School_Gradebook) | Flask · MySQL · SQLAlchemy |
